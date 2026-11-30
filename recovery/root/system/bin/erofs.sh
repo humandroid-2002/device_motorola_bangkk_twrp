@@ -213,7 +213,7 @@ abortS() {
         sync
         # the script will reboot automatically to ensure partitions are properly defined.
         sleep 1
-        reboot recovery
+        reboot bootloader
     fi
     exit 0
 }
